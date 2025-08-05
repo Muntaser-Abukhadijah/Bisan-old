@@ -62,5 +62,5 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "friendly_id", "~> 5.4.0"
+gem "friendly_id", "~> 5.5.1"
 gem "kaminari"
